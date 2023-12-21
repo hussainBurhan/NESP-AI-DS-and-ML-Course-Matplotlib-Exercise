@@ -3,6 +3,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+import utils.transport
+import utils.session
 # Reading the CSV file
 phone_csv = pd.read_csv("Mobile phone price.csv")
 
